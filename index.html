@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Music App</title>
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+  
+
+<div id="principal">
+
+    <!-- SIDEBAR -->
+    <div id="sidebar">
+
+        <div id="perfil">
+            <div id="avatar">
+                <img src="cora.jpg" alt="Avatar">
+            </div>
+            <h3>KENDY</h3>
+        </div>
+
+        <div class="menu">
+            <p class="menu-titulo">MENU</p>
+            <li><i class="fa-solid fa-house"></i> Home</li>
+            <li><i class="fa-solid fa-music"></i> Generos</li>
+            <li><i class="fa-solid fa-compact-disc"></i> Albums</li>
+            <li><i class="fa-solid fa-user"></i> Artistas</li>
+            <li><i class="fa-solid fa-podcast"></i> Podcast</li>
+        </div>
+
+        <div class="menu">
+            <p class="menu-titulo">LIBRARY</p>
+             <li><i class="fa-solid fa-heart"></i> Favoritos</li>
+             <li><i class="fa-solid fa-fire"></i> Popular</li>
+             <li><i class="fa-solid fa-folder"></i> Mi musica</li>
+        </div>
+
+        <div class="lyrics-box">
+
+            <div class="lyrics-header">
+                <div class="lyrics-album"></div>
+                <div>
+                    <p class="lyrics-song">Need To Know</p>
+                    <p class="lyrics-artist">Doja Cat</p>
+                </div>
+            </div>
+
+            <div class="lyrics-content">
+                <p>I can't help but feel it...</p>
+                <p class="active-line">Boy, you're so obsessed with me...</p>
+                <p>I can be your fantasy...</p>
+                <p>Tell me how you want it...</p>
+                <p>Baby, I’m the one you need...</p>
+                <p>I can't help but feel it...</p>
+                <p>Boy, you're so obsessed with me...</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CONTENIDO -->
+    <div id="contenido">
+
+        <!-- IZQUIERDA -->
+        <div id="main">
+
+            <h1>HOME</h1>
+
+            
+                <div class="carrusel">
+                    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000" data-bs-pause="false">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        </div>
+
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="bruno.jpg" class="d-block w-100" alt="imagen">
+                                    <div class="carousel-caption d-none d-md-block">
+                                        <h5>BRUNO MARS</h5>
+                                        <p>Mezcla de funk, pop y R&B con una energía escénica impresionante y shows llenos de ritmo.</p>
+                                    </div>
+                            </div>
+
+                            <div class="carousel-item active">
+                                <img src="cold.jpg" class="d-block w-100" alt="imagen">
+                                    <div class="carousel-caption d-none d-md-block">
+                                        <h5>COLDPLAY</h5>
+                                        <p>Sonidos alternativos y atmosféricos que crean himnos emotivos con letras inspiradoras.</p>
+                                    </div>
+                            </div>
+
+                            <div class="carousel-item active">
+                                <img src="adele.jpg" class="d-block w-100" alt="imagen">
+                                    <div class="carousel-caption d-none d-md-block">
+                                        <h5>ADELE</h5>
+                                        <p>Una de las voces más poderosas del pop, conocida por baladas intensas y letras cargadas de emoción.</p>
+                                    </div>
+                            </div>
+                        </div>
+
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            
+
+            <div class="titulo-seccion">
+                <h3>PlayList</h3>
+                <a href="#" class="see-more">See More</a>
+            </div>
+
+            <div class="playlist-grid">
+
+                <div class="playlist-card" data-src="somebody.mp3" data-title="somebody" data-artist="The 1975" data-cover="somebody.jpg">
+                    <div class="playlist-card-img">
+                        <img src="somebody.jpg" alt="Somebody">
+                        <div class="playlist-card-play"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <p class="playlist-card-title">Somebody Else</p>
+                    <p class="playlist-card-artist">The 1975</p>
+                </div>
+
+                <div class="playlist-card" data-src="something.mp3" data-title="Something Just Like This" data-artist="The Chainsmokers, Coldplay" data-cover="coldplay.jpg">
+                    <div class="playlist-card-img">
+                        <img src="coldplay.jpg" alt="Coldplay">
+                        <div class="playlist-card-play"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <p class="playlist-card-title">Something Just</p>
+                    <p class="playlist-card-artist">The Chainsmokers</p>
+                </div>
+
+                <div class="playlist-card" data-src="stereolove.mp3" data-title="Stereo Love" data-artist="Edward Maya, Vika Jigulina" data-cover="stereo2.jpg">
+                    <div class="playlist-card-img">
+                        <img src="stereo2.jpg" alt="Edward">
+                        <div class="playlist-card-play"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <p class="playlist-card-title">Stereo Love</p>
+                    <p class="playlist-card-artist">Edward Maya</p>
+                </div>
+
+                <div class="playlist-card" data-src="sexybitch.mp3" data-title="Sexy Bitch" data-artist="David Guetta, Akon" data-cover="sexybitch.jpg">
+                    <div class="playlist-card-img">
+                        <img src="sexybitch.jpg" alt="David">
+                        <div class="playlist-card-play"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <p class="playlist-card-title">Sexy Bitch</p>
+                    <p class="playlist-card-artist">David Guetta, Akon</p>
+                </div>
+
+            </div>
+
+            <div class="titulo-seccion">
+                <h3>Trending</h3>
+                <a href="#" class="see-more">See More</a>
+            </div>
+
+        <div class="trending">
+
+            <div class="trend-item">
+                <span class="number">01</span>
+
+                <img src="ibiza.jpg" class="trend-img">
+
+                <div class="trend-info">
+                    <p class="trend-title">I took a pill in Ibiza</p>
+                    <p class="trend-artist">Mike Posner · Pop</p>
+                </div>
+
+                <div class="trend-bar">
+                    <div class="progress"></div>
+                </div>
+
+                <span class="time">3:18</span>
+
+                <div class="play-btn">
+                    <i class="fa-solid fa-play"></i>
+                </div>
+            </div>
+
+
+            <div class="trend-item">
+                <span class="number">02</span>
+
+                <img src="girls.jpeg" class="trend-img">
+
+                <div class="trend-info">
+                    <p class="trend-title">Girls like you</p>
+                    <p class="trend-artist">Cardi B ft Maroon 5 · Hip-Pop</p>
+                </div>
+
+                <div class="trend-bar">
+                    <div class="progress"></div>
+                </div>
+
+                <span class="time">3:35</span>
+
+                <div class="play-btn">
+                    <i class="fa-solid fa-play"></i>
+                </div>
+            </div>
+        </div>
+
+        </div>
+
+        <!-- DERECHA -->
+        <div id="right">
+
+            <div class="top-bar">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search music...">
+                </div>
+
+                <div class="notification">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="badge">3</span>
+                </div>
+
+            </div>
+
+            <div id="topartist">
+                <h3>Top Artist</h3>
+
+                <div class="artist">
+                    <div class="artist-img">
+                        <img src="cardi.jpg" alt="CardiB">
+                    </div>
+                    <div>
+                        <p class="nombre">Cardi B</p>
+                        <p class="seguidores">110M Followers</p>
+                    </div>
+                </div>
+
+                <div class="artist">
+                    <div class="artist-img">
+                        <img src="weekend.jpg" alt="The Weeknd">
+                    </div>
+                    <div>
+                        <p class="nombre">The Weeknd</p>
+                        <p class="seguidores">102M Followers</p>
+                    </div>
+                </div>
+
+                <div class="artist">
+                    <div class="artist-img">
+                        <img src="bruno2.jpg" alt="Bruno Mars">
+                    </div>
+                    <div>
+                        <p class="nombre">Bruno Mars</p>
+                        <p class="seguidores">80M Followers</p>
+                    </div>
+                </div>
+            </div>
+
+           <div id="player">
+    
+                <div class="player-top">
+                    <div class="player-img">
+                        <img src="stereo2.jpg" alt="imagen">
+                    </div>
+
+                    <div class="song-info">
+                        <p class="song">Stereo Love</p>
+                        <p class="artist-name">Edward Maya ft Vika Jigulina</p>
+                    </div>
+                </div>
+
+                <!-- BARRA DE PROGRESO -->
+                <div class="equalizer-big" id="equalizer">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <!-- PROGRESS BAR -->
+                <div class="player-progress-container">
+                    <span class="player-time" id="currentTime">0:00</span>
+                    <div class="player-progress-bar" id="progressBar">
+                        <div class="player-progress-fill" id="progressFill"></div>
+                    </div>
+                    <span class="player-time" id="totalTime">4:07</span>
+                </div>
+
+                <audio id="audio">
+                    <source id="audioSource" src="" type="audio/mpeg">
+                </audio>
+
+                <div class="player-controls">
+                    <i class="fa-solid fa-backward-step" id="prevBtn"></i>
+                    <div class="play-btn" id="playBtn">
+                        <i class="fa-solid fa-play" id="playIcon"></i>
+                    </div>
+                    <i class="fa-solid fa-forward-step" id="nextBtn"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script>
+  const audio = document.getElementById('audio');
+  const audioSource = document.getElementById('audioSource');
+  const songTitle = document.querySelector('.song');
+  const artistName = document.querySelector('.artist-name');
+  const playerImg = document.querySelector('.player-img img');
+  const playIcon = document.getElementById('playIcon');
+  const playBtn = document.getElementById('playBtn');
+  const equalizer = document.getElementById('equalizer');
+  const playlistCards = document.querySelectorAll('.playlist-card');
+
+   
+    let currentIndex = -1; // índice de la canción actual
+
+    function playSong(index) {
+    if (index < 0) index = playlistCards.length - 1; // vuelve al final
+    if (index >= playlistCards.length) index = 0;    // vuelve al inicio
+
+    const card = playlistCards[index];
+    currentIndex = index;
+
+    const src = card.getAttribute('data-src');
+    const title = card.getAttribute('data-title');
+    const artist = card.getAttribute('data-artist');
+    const cover = card.getAttribute('data-cover');
+
+    audioSource.src = src;
+    audio.load();
+    audio.play();
+
+    if (songTitle) songTitle.textContent = title;
+    if (artistName) artistName.textContent = artist;
+    if (playerImg) playerImg.src = cover;
+
+    playlistCards.forEach(c => c.classList.remove('active'));
+    card.classList.add('active');
+
+    if (playIcon) {
+        playIcon.classList.remove('fa-play');
+        playIcon.classList.add('fa-pause');
+    }
+    if (equalizer) equalizer.classList.add('playing');
+    }
+
+    // Click en las cards
+    playlistCards.forEach((card, index) => {
+    card.addEventListener('click', function() {
+        playSong(index);
+    });
+    });
+
+    // Botones siguiente y anterior
+    
+    document.getElementById('nextBtn').addEventListener('click', () => {
+    playSong(currentIndex + 1);
+    });
+
+    document.getElementById('prevBtn').addEventListener('click', () => {
+    playSong(currentIndex - 1);
+    });
+
+    // Cuando termina la canción, pasa a la siguiente automáticamente
+    audio.addEventListener('ended', function() {
+    playSong(currentIndex + 1);
+    });
+  
+
+  // Play/pause button in the player
+  if (playBtn) {
+    playBtn.addEventListener('click', function() {
+      if (audio.paused) {
+        audio.play();
+        if (playIcon) {
+          playIcon.classList.remove('fa-play');
+          playIcon.classList.add('fa-pause');
+        }
+        if (equalizer) equalizer.classList.add('playing');
+      } else {
+        audio.pause();
+        if (playIcon) {
+          playIcon.classList.remove('fa-pause');
+          playIcon.classList.add('fa-play');
+        }
+        if (equalizer) equalizer.classList.remove('playing');
+      }
+    });
+  }
+
+  
+
+const progressBar = document.getElementById('progressBar');
+const progressFill = document.getElementById('progressFill');
+const currentTimeEl = document.getElementById('currentTime');
+const totalTimeEl = document.getElementById('totalTime');
+
+// Función para formatear tiempo
+function formatTime(seconds) {
+  const mins = Math.floor(seconds / 60);
+  const secs = Math.floor(seconds % 60);
+  return `${mins}:${secs.toString().padStart(2, '0')}`;
+}
+
+// Actualizar barra y tiempo mientras suena
+audio.addEventListener('timeupdate', function() {
+  if (audio.duration) {
+    const percent = (audio.currentTime / audio.duration) * 100;
+    progressFill.style.width = percent + '%';
+    currentTimeEl.textContent = formatTime(audio.currentTime);
+  }
+});
+
+// Mostrar duración total cuando cargue
+audio.addEventListener('loadedmetadata', function() {
+  totalTimeEl.textContent = formatTime(audio.duration);
+});
+
+// Click en la barra para saltar a ese punto
+progressBar.addEventListener('click', function(e) {
+  const rect = this.getBoundingClientRect();
+  const clickX = e.clientX - rect.left;
+  const percent = clickX / rect.width;
+  audio.currentTime = percent * audio.duration;
+});
+
+
+</script>
+
+</html>
